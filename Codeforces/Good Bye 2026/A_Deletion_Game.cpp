@@ -37,7 +37,6 @@ void solve()
             erased++;
         }
     }
-
     cout << erased << endl;
 }
 
